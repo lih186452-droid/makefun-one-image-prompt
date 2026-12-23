@@ -1,11 +1,12 @@
 from pathlib import Path
 
 prompt = (
-    "Show [subject]. Cast a narrow shadow across it from just out of frame. "
-    "Keep the edge crisp on raised areas, soft in recesses."
+    "Show [subject]. Light it through a torn blind. "
+    "Let one small notch of light cut into the shadow's straight edge."
 )
-detail = "One shadow edge that softens in recesses."
+detail = "A small notch of light in a straight shadow edge."
 assert len(prompt) <= 140
+assert all(line.strip() and line.splitlines() == [line] for line in (prompt, detail))
 
 if __name__ == "__main__":
     output = Path("/output/entry.txt")

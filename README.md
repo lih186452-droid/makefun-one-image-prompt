@@ -3,8 +3,9 @@
 [![rank](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/lih186452-droid/makefun-one-image-prompt/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/leaderboard)
 [![reward](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/lih186452-droid/makefun-one-image-prompt/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
 
-> Show [subject]. Cast a narrow shadow across it from just out of frame. Keep the edge crisp on raised areas, soft in recesses.  
-> One shadow edge that softens in recesses.
+> Show [subject]. Light it through a torn blind. Let one small notch of light cut into the shadow's straight edge.
+>
+> A small notch of light in a straight shadow edge.
 
 ## Run
 
